@@ -1,4 +1,4 @@
-Here is a helpful list based on current documentation from nVidia:
+Here is a helpful list based on current documentation from Nvidia:
 
 Model | Compatibility | nvcc flag
 :---: | :---: | :---:
